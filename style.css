@@ -92,3 +92,18 @@ section>figure.supp{margin:var(--gap) 0 0;display:grid;grid-template-columns:min
  #appendix-1 .zoom{grid-column:2}
 }
 dialog img:not(.large){max-height:92vh;object-fit:contain}
+
+#benchmark-table table{font-size:clamp(13px,1.35vw,15px)}
+#benchmark-table :is(th,td){padding:9px clamp(6px,.72vw,10px)}
+#benchmark-table .ref{color:#315e9c;font-weight:400;font-size:.91em}
+#benchmark-table u{text-underline-offset:3px}
+#benchmark-table strong{font-weight:750}
+#benchmark-table .ours,#benchmark-table tbody tr:last-child{background:white;color:#102440}
+#benchmark-table .ours td{font-weight:400}
+#benchmark-table .ours>*{border-top:2px solid #8798aa}
+#benchmark-table .ours td:nth-child(n+6),#benchmark-table tbody tr:last-child td{background:#e3f3fb}
+#benchmark-table tbody tr:last-child>*{font-weight:700}
+#benchmark-table tbody tr:last-child th{text-align:left}
+@media(max-width:900px){
+ #benchmark-table tbody th[scope=row],#benchmark-table thead th[rowspan]:first-child{position:sticky;left:0;background:#f5f8fb;box-shadow:1px 0 #dbe3ef}
+}
