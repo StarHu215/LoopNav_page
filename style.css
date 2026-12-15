@@ -77,3 +77,18 @@ section>article+article,section>aside+article{border-top:1px solid var(--line);p
 #abstract{background:#f3f7fb;border:1px solid #dfe8f1;border-radius:18px;padding:clamp(20px,3vw,36px);margin-top:var(--gap)}
 #abstract h3{font-size:clamp(22px,2vw,26px);margin:0 0 12px}
 #abstract p{max-width:none;margin:0;color:#334960;font-size:clamp(16px,1.4vw,17px);line-height:1.75}
+
+/* Supplementary examples */
+section>figure.supp{margin:var(--gap) 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.supp figcaption{grid-row:1;margin:0}
+.supp h3{margin:0 0 9px;font-size:clamp(21px,2vw,25px)}
+.supp p{font-size:16px;line-height:1.7;margin:0;max-width:95ch}
+.supp .zoom{padding:1.6%;align-self:center}
+.supp .zoom span{background:white;line-height:1.1;border-radius:4px}
+#appendix-1 .zoom{padding:3%;max-width:540px;justify-self:center}
+@media(min-width:761px){
+ section>#appendix-1.supp{grid-template-columns:1fr 1.1fr;align-items:center;gap:var(--gap)}
+ #appendix-1 figcaption{grid-column:1}
+ #appendix-1 .zoom{grid-column:2}
+}
+dialog img:not(.large){max-height:92vh;object-fit:contain}
